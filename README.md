@@ -15,6 +15,7 @@ Five original songs written by Eve & Songsmith Studio and rendered as full vocal
 | 5 | **First Light Over the Ridge** | Cinematic Indie Rock / Anthemic Folk-Rock | 4:00 | [Download / Play](https://raw.githubusercontent.com/Brionwickstrom/eve-songsmith-five-songs/main/audio/05-first-light-over-the-ridge.mp3) |
 | 6 | **Two Percent (All the Fire)** | Fuzz-Blues Stomp-Rock Anthem | 3:07 (clean remaster v2) | [Download / Play](https://raw.githubusercontent.com/Brionwickstrom/eve-songsmith-five-songs/main/audio/06-two-percent-all-the-fire-v2.mp3) |
 | 8 | **Two Thirty-Seven & a Pentagram** | Gothic Industrial Dance (cathedral organ, industrial beat, acid bass) | 2:59 | [Download / Play](https://raw.githubusercontent.com/Brionwickstrom/eve-songsmith-five-songs/main/audio/08-two-thirty-seven-and-a-pentagram.mp3) |
+| 10 | **Two Thirty-Seven & a Pentagram (v2, Clear Vocals)** | Gothic Industrial Dance (clear-vocal mix of track 9) | 2:50 | [Download / Play](https://raw.githubusercontent.com/Brionwickstrom/eve-songsmith-five-songs/main/audio/10-two-thirty-seven-and-a-pentagram-clear-vocals.mp3) |
 
 Bonus instrumental-only studio mixes are also included in `/instrumental/`.
 
