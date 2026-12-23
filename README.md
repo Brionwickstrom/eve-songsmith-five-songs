@@ -13,6 +13,7 @@ Five original songs written by Eve & Songsmith Studio and rendered as full vocal
 | 3 | **Too Many Windows Open** | Indie Synth-Pop / Dance-Punk | 2:26 | [Download / Play](https://raw.githubusercontent.com/Brionwickstrom/eve-songsmith-five-songs/main/audio/03-too-many-windows-open.mp3) |
 | 4 | **Good Wood, True Line** | Stripped-Down Acoustic Folk / Appalachian Ballad | 2:57 | [Download / Play](https://raw.githubusercontent.com/Brionwickstrom/eve-songsmith-five-songs/main/audio/04-good-wood-true-line.mp3) |
 | 5 | **First Light Over the Ridge** | Cinematic Indie Rock / Anthemic Folk-Rock | 4:00 | [Download / Play](https://raw.githubusercontent.com/Brionwickstrom/eve-songsmith-five-songs/main/audio/05-first-light-over-the-ridge.mp3) |
+| 6 | **Two Percent (All the Fire)** | Fuzz-Blues Stomp-Rock Anthem | 4:00 | [Download / Play](https://raw.githubusercontent.com/Brionwickstrom/eve-songsmith-five-songs/main/audio/06-two-percent-all-the-fire.mp3) |
 
 Bonus instrumental-only studio mixes are also included in `/instrumental/`.
 
@@ -281,3 +282,62 @@ First light over the ridge, and we're ready to roll!
 
 [Outro]
 Whoa-oh-oh-oh... first light over the ridge...
+
+---
+
+## 6. Two Percent (All the Fire)
+- **Style Prompt:** Fuzz-blues stomp-rock anthem, 122 BPM, E minor, snarling fuzz electric guitar riff, heavy boot-stomp drums and handclaps, gritty Hammond B3 organ swells, strutting bassline, raspy powerhouse rock vocals with gang backing shouts, Joan Jett meets The Black Keys and Fleetwood Mac.
+- **Lyrics:**
+[Verse 1]
+Streetlights flicker when she walks down the block,
+Stopped three watches and a grandfather clock.
+Doctors had to double up the lidocaine dose—
+Said "Ma'am, you're less of a patient and more of a ghost."
+She don't tan in the summer, she just charges her cells,
+Got a PhD in chaos and a minor in spells.
+
+[Pre-Chorus]
+Somebody told her, "Hey, maybe calm down"—
+They're still digging his truck out from under the ground!
+
+[Chorus]
+She's two percent of the planet, ninety-eight percent of the smoke!
+Half a Celtic goddess, half a bad-idea joke!
+With the copper in her hair and the hexes in her eyes,
+You don't tame a wildfire, baby—you just stand back and survive!
+Sign the waiver! Yeah, she's two percent and all the fire!
+
+[Verse 2]
+She can kill an alternator just by squinting at the hood,
+Talks to stray black cats like they're up to no good.
+Remembers one dumb thing you said in 2019,
+And she'll summon up a hailstorm just to ruin your scene.
+Got a heart made of gold and a fuse half an inch,
+She'll save your whole life, then roast you in a pinch.
+
+[Pre-Chorus]
+Somebody whispered, "She's a little intense"—
+Now his Wi-Fi's cursed and he's missing a fence!
+
+[Chorus]
+She's two percent of the planet, ninety-eight percent of the smoke!
+Half a Celtic goddess, half a bad-idea joke!
+With the copper in her hair and the hexes in her eyes,
+You don't tame a wildfire, baby—you just stand back and survive!
+Sign the waiver! Yeah, she's two percent and all the fire!
+
+[Bridge]
+Go ahead and call her crazy, go ahead and call her loud—
+She's the only one with lightning sitting quiet in her cloud.
+When the dark comes knocking and the brave men fold,
+You're gonna pray for the witch with the crown of red gold!
+
+[Final Chorus]
+She's two percent of the planet, ninety-eight percent of the smoke!
+Half a Celtic goddess, half a bad-idea joke!
+With the copper in her hair and the hexes in her eyes,
+You don't tame a wildfire, baby—you just stand back and survive!
+Sign the waiver! Yeah, she's two percent and all the fire!
+
+[Outro]
+And yeah, she's right behind you.
