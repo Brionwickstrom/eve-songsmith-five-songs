@@ -14,6 +14,7 @@ Five original songs written by Eve & Songsmith Studio and rendered as full vocal
 | 4 | **Good Wood, True Line** | Stripped-Down Acoustic Folk / Appalachian Ballad | 2:57 | [Download / Play](https://raw.githubusercontent.com/Brionwickstrom/eve-songsmith-five-songs/main/audio/04-good-wood-true-line.mp3) |
 | 5 | **First Light Over the Ridge** | Cinematic Indie Rock / Anthemic Folk-Rock | 4:00 | [Download / Play](https://raw.githubusercontent.com/Brionwickstrom/eve-songsmith-five-songs/main/audio/05-first-light-over-the-ridge.mp3) |
 | 6 | **Two Percent (All the Fire)** | Fuzz-Blues Stomp-Rock Anthem | 3:07 (clean remaster v2) | [Download / Play](https://raw.githubusercontent.com/Brionwickstrom/eve-songsmith-five-songs/main/audio/06-two-percent-all-the-fire-v2.mp3) |
+| 8 | **Two Thirty-Seven & a Pentagram** | Gothic Industrial Dance (cathedral organ, industrial beat, acid bass) | 2:59 | [Download / Play](https://raw.githubusercontent.com/Brionwickstrom/eve-songsmith-five-songs/main/audio/08-two-thirty-seven-and-a-pentagram.mp3) |
 
 Bonus instrumental-only studio mixes are also included in `/instrumental/`.
 
@@ -341,3 +342,65 @@ Sign the waiver! Yeah, she's two percent and all the fire!
 
 [Outro]
 And yeah, she's right behind you.
+
+---
+
+## 8. Two Thirty-Seven & a Pentagram
+- **Style Prompt:** Crisp studio-mastered gothic industrial dance anthem, 126 BPM, C minor, booming cathedral pipe organ, pounding electronic industrial four-on-the-floor beat, driving acid synth bassline, sharp dark electronic synths, theatrical powerhouse rock-dance vocals with playful gang shouts, Lords of Acid meets My Life with the Thrill Kill Kult, clean high-fidelity studio mix.
+- **Lyrics:**
+[Verse 1]
+Copper hair in candlelight, chalk upon the floor,
+She draws a glowing pentagram behind the pantry door.
+Summons up three demons in bespoke obsidian suits,
+Not to curse the neighborhood, just to bring the hungry soup.
+She hexes crooked landlords till they refund every dime,
+Dark magic on the payroll, doing good on overtime.
+Her hellhound's on a velvet leash, her cauldron's boiling bright,
+The sweetest little necromancer saving souls tonight.
+
+[Chorus]
+Light the candles, crank the bass, let the pipe organ slam!
+We're saving the world on two thirty-seven and a pentagram!
+Demons in the hallway, solder in the pan,
+A redhead witch in leather and her mad Italian man!
+Spin the dials, raise the dead, dance beneath the chandelier,
+It's chaos with a conscience, baby, welcome to the fear!
+
+[Verse 2]
+Down in the basement, espresso in his vein,
+Her husband's an Italian genius hacking through the mainframe.
+He can crack a satellite with copper wire and bent,
+As long as every single job costs two dollars thirty-seven cents!
+He's routing through the firewall, a mastermind in flight,
+Till a curvy goth in velvet boots walks past the cellar light.
+His jaw drops to the circuit board, his whole brain hits the floor,
+And his redhead wife just smiles and locks the lab room door.
+She puts on dark eyeliner and a corset laced up tight,
+Now hack the city power grid, amore, by tonight!
+
+[Chorus]
+Light the candles, crank the bass, let the pipe organ slam!
+We're saving the world on two thirty-seven and a pentagram!
+Demons in the hallway, solder in the pan,
+A redhead witch in leather and her mad Italian man!
+Spin the dials, raise the dead, dance beneath the chandelier,
+It's chaos with a conscience, baby, welcome to the fear!
+
+[Bridge]
+Now watch the little silhouette standing on the stairs,
+Half hellfire enchantment, half genius unawares.
+They whisper to their father, Mom said I can weld the drone,
+Then tell their mother, Dad approved a portal by my phone.
+The demons take their orders, the router's hijacked too,
+Two legends of the underworld outsmarted by their youth!
+
+[Chorus]
+Light the candles, crank the bass, let the pipe organ slam!
+We're saving the world on two thirty-seven and a pentagram!
+Demons in the hallway, solder in the pan,
+A redhead witch in leather and her mad Italian man!
+The kid is running both of them beneath the chandelier,
+It's dark magic, spare change, and velvet, welcome to the fear!
+
+[Outro]
+Two dollars, thirty-seven cents. Keep the change.
