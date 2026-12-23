@@ -13,7 +13,7 @@ Five original songs written by Eve & Songsmith Studio and rendered as full vocal
 | 3 | **Too Many Windows Open** | Indie Synth-Pop / Dance-Punk | 2:26 | [Download / Play](https://raw.githubusercontent.com/Brionwickstrom/eve-songsmith-five-songs/main/audio/03-too-many-windows-open.mp3) |
 | 4 | **Good Wood, True Line** | Stripped-Down Acoustic Folk / Appalachian Ballad | 2:57 | [Download / Play](https://raw.githubusercontent.com/Brionwickstrom/eve-songsmith-five-songs/main/audio/04-good-wood-true-line.mp3) |
 | 5 | **First Light Over the Ridge** | Cinematic Indie Rock / Anthemic Folk-Rock | 4:00 | [Download / Play](https://raw.githubusercontent.com/Brionwickstrom/eve-songsmith-five-songs/main/audio/05-first-light-over-the-ridge.mp3) |
-| 6 | **Two Percent (All the Fire)** | Fuzz-Blues Stomp-Rock Anthem | 4:00 | [Download / Play](https://raw.githubusercontent.com/Brionwickstrom/eve-songsmith-five-songs/main/audio/06-two-percent-all-the-fire.mp3) |
+| 6 | **Two Percent (All the Fire)** | Fuzz-Blues Stomp-Rock Anthem | 3:07 (clean remaster v2) | [Download / Play](https://raw.githubusercontent.com/Brionwickstrom/eve-songsmith-five-songs/main/audio/06-two-percent-all-the-fire-v2.mp3) |
 
 Bonus instrumental-only studio mixes are also included in `/instrumental/`.
 
