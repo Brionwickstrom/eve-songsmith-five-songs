@@ -404,3 +404,11 @@ It's dark magic, spare change, and velvet, welcome to the fear!
 
 [Outro]
 Two dollars, thirty-seven cents. Keep the change.
+
+
+---
+
+### Track 9: Two Thirty-Seven & a Pentagram (v2)
+- **Genre:** Gothic Industrial / Dark Electro-Dance (C minor, 126 BPM)
+- **Audio:** [09-two-thirty-seven-and-a-pentagram-v2.mp3](audio/09-two-thirty-seven-and-a-pentagram-v2.mp3) (2:50, 320 kbps MP3, 6.81 MB)
+- **Direct Raw URL:** https://raw.githubusercontent.com/Brionwickstrom/eve-songsmith-five-songs/main/audio/09-two-thirty-seven-and-a-pentagram-v2.mp3
